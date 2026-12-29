@@ -1,0 +1,8 @@
+/build/
+/dist/
+*.user
+*.pdb
+*.pfx
+*.key
+*.snk
+*.log
